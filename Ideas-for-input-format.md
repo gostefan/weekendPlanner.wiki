@@ -3,10 +3,9 @@ This would be one file per person for the whole year (or forever). All dates wou
 The advantage is that all can edit theirs at the same time.
 The disadvantage is that the dates to distribute need to be entered separately.
 
-    Name
-    Block Date 1
-    Block Date 2
-    Block Date 3
+    John
+    20.05.
+    27.05.
 
 # One big .csv file (editable through excel).
 This might be cool but might also prove a hassle as people need to save it as a .csv and not a .xlsx file.
